@@ -53,11 +53,7 @@ Hi there! I'm a **Backend Engineer** based in **Demak, Indonesia**. I have a dee
 <div align="center">
 
 <a href="https://github.com/inihikam">
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=inihikam&count_private=true&show_icons=true&theme=dracula&hide_border=true" alt="stats" width="48%" />
-</a>
-
-<a href="https://github.com/inihikam">
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=inihikam&layout=compact&theme=dracula&hide_border=true" alt="languages" width="48%" />
+<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=inihikam&layout=compact&theme=dracula&hide_border=true" alt="languages" width="50%" />
 </a>
 
 </div>
