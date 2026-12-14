@@ -1,61 +1,44 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=M.%20Maulana%20Hikam%20&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20|%20DevSecOps%20Enthusiast&descAlignY=55&descAlign=50" width="100%" alt="header" />
-</div>
+<p align="right">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.id.md">Bahasa Indonesia</a>
+</p>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-en-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-en-light.svg" />
+  <img src="./assets/header-en-dark.svg" alt="M. Maulana Hikam — Backend Systems Engineer" width="100%" />
+</picture>
 
-<a href="https://linkedin.com/in/muhammad-maulana-hikam-38105b1b8" target="_blank">
-<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-</a>
-<a href="mailto:maulanahikam363@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="gmail" />
-</a>
-
-</div>
-
----
-
-### 👨‍💻 About Me
-
-Hi there! I'm a **Backend Engineer** based in **Demak, Indonesia**. I have a deep interest in developing *scalable* systems, server security, and *microservices* architecture.
-
-- 🔭 I’m currently working on a **Web Application** project.
-- 🌱 I’m currently learning **Rust and Svelte**.
-- 💬 Ask me about **Laravel, Docker, System Administration**.
-- 📫 Reach me at: **maulanahikam363@gmail.com**.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<a href="https://github.com/inihikam">
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=inihikam&layout=compact&theme=dracula&hide_border=true" alt="languages" width="50%" />
-</a>
-
-</div>
-<br clear="all" />
 <br />
+
+I design and build backend systems for enterprise and institutional teams in Indonesia, from multi-tenant databases to compute-heavy services. Most of my work lives in private GitLab repositories; below are anonymized notes on a few systems I've built.
+
+### Selected Work
+
+**Multi-Company Holding ERP & Warehouse Platform**<br />
+Single-deployment holding platform serving multiple operating entities with three-layer tenant isolation: fail-closed application scopes, composite foreign keys, and PostgreSQL `FORCE ROW LEVEL SECURITY` enforced via a dedicated non-bypass runtime role, paired with Octane state-reset guards and consolidated financial reporting.<br />
+*Laravel · Octane (FrankenPHP) · PostgreSQL · Vue 3 · Docker*
+
+**AI Paint Visualizer & Intrinsic Shading Pipeline**<br />
+Room recoloring system serving Web (WebGL2 GLSL) and Android Flutter (`ui.FragmentProgram`) clients through a unified REST API and an asynchronous Python FastAPI + Redis worker (Mask2Former, Depth-Anything-V2, Marigold intrinsic shading), packaged with dual GPU and CPU Docker profiles.<br />
+*Laravel · Python (FastAPI) · WebGL2 / GLSL · Vue 3 · PostgreSQL · Redis*
+
+**Academic Operations Core & Rust Auto-Scheduler**<br />
+School management platforms combining Laravel (Livewire, FrankenPHP, on-premise Docker behind Cloudflare Tunnel) with a dedicated Rust microservice for parallel backtracking timetable generation and bulk-insert persistence.<br />
+*Laravel · Rust · Livewire · FrankenPHP · MySQL · Docker*
+
+**Real-Time Queue & Spatial Mobility Systems**<br />
+Public-service queue platforms with WebSocket broadcasting and background job orchestration, alongside urban routing services running on self-hosted OSRM and GIS engines.<br />
+*Laravel Octane · Reverb · Horizon · OSRM / GIS · PostgreSQL*
+
+### Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Backend** | PHP (Laravel, Octane / FrankenPHP, Livewire, Reverb) · Rust · Go · Python (FastAPI) |
+| **Data & AI** | PostgreSQL (RLS, JSONB) · Redis · MySQL · AI Vision Pipelines · WebGL2 / GLSL |
+| **Frontend** | TypeScript · Vue 3 · Tailwind CSS |
+| **Infrastructure** | Docker · Linux · Cloudflare Tunnel · Nginx · GitLab CI |
+
+---
+
+<sub>Contact: <a href="mailto:maulanahikam363@gmail.com">maulanahikam363@gmail.com</a></sub>

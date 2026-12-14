@@ -1,0 +1,22 @@
+<svg viewBox="0 0 680 152" width="680" height="152" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="M. Maulana Hikam — Backend Systems Engineer">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e5e9ef" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="679" height="151" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="1" y="1" width="678" height="150" rx="10" fill="url(#grid)" opacity="0.9"/>
+
+  <!-- Subtle left blueprint accent rule -->
+  <rect x="28" y="30" width="3" height="92" rx="1.5" fill="#0969da"/>
+
+  <!-- Top metadata -->
+  <text x="46" y="42" fill="#59636e" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace" font-size="13">@inihikam</text>
+  <text x="650" y="42" text-anchor="end" fill="#59636e" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace" font-size="13">INDONESIA</text>
+
+  <!-- Primary identity -->
+  <text x="46" y="82" fill="#1f2328" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5">M. Maulana Hikam</text>
+  <text x="46" y="106" fill="#0969da" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Backend Systems Engineer</text>
+  <text x="46" y="128" fill="#59636e" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace" font-size="13.5">Multi-Tenant Backends · Rust Services · AI Vision Pipelines</text>
+</svg>
